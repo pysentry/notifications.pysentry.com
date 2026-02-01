@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "notifications": [
+    {
+      "id": "survey-2026-01",
+      "title": "Help improve PySentry",
+      "message": "Quick 4-min survey about your usage",
+      "url": "https://tally.so/r/mYNPNv",
+
+      "starts_at": "2026-01-30T00:00:00Z",
+      "expires_at": "2026-03-01T00:00:00Z",
+
+      "show_once": false
+    }
+  ]
+}
